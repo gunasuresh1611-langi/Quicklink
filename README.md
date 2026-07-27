@@ -1,0 +1,2 @@
+# Quicklink
+Easy to view
